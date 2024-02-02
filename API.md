@@ -1,5 +1,3 @@
-# API
-
 The Glimpse API is a NestJS-powered backend using GraphQL as the public interface for our database.
 
 ## Glossary
