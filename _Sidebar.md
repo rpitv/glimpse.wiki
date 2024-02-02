@@ -14,11 +14,11 @@
 * **[CASL Integration](https://github.com/rpitv/glimpse/wiki/API-CASL-Integration)**
 * **[Authentication](https://github.com/rpitv/glimpse/wiki/Authentication)**
 * **[Authorization](https://github.com/rpitv/glimpse/wiki/API-Authorization)**
-* **[Types](https://github.com/rpitv/glimpse/wiki/Types)**
-  * **[Input Types](https://github.com/rpitv/glimpse/wiki/Types#input-types)**
+* **[Types](https://github.com/rpitv/glimpse/wiki/API-Types)**
+  * **[Input Types](https://github.com/rpitv/glimpse/wiki/API-Types#input-types)**
 * **[Rate Limiting](https://github.com/rpitv/glimpse/wiki/Rate-Limiting)**
-* **[Bootstrapping](https://github.com/rpitv/glimpse/wiki/Bootstrapping)**
-* **[Deployment](https://github.com/rpitv/glimpse/wiki/Deployment)**
+* **[Bootstrapping](https://github.com/rpitv/glimpse/wiki/API-Bootstrapping)**
+* **[Deployment](https://github.com/rpitv/glimpse/wiki/API-Deployment)**
 
 ***
 
