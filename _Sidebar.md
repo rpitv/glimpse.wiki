@@ -11,7 +11,7 @@
   * **[Prisma Schema](https://github.com/rpitv/glimpse/wiki/Database#prisma-schema)**
   * **[Prisma Client](https://github.com/rpitv/glimpse/wiki/Database#prisma-client)**
   * **[Prisma Migrate](https://github.com/rpitv/glimpse/wiki/Database#prisma-migrate)**
-* **[CASL Integration](https://github.com/rpitv/glimpse/wiki/CASL-Integration)**
+* **[CASL Integration](https://github.com/rpitv/glimpse/wiki/API-CASL-Integration)**
 * **[Authentication](https://github.com/rpitv/glimpse/wiki/Authentication)**
 * **[Authorization](https://github.com/rpitv/glimpse/wiki/Authorization)**
 * **[Types](https://github.com/rpitv/glimpse/wiki/Types)**
