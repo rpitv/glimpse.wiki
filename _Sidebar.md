@@ -4,8 +4,8 @@
 
 ## API
 
-* **[Introduction](https://github.com/rpitv/glimpse-api/wiki)**
-  * **[Glossary](https://github.com/rpitv/glimpse-api/wiki#glossary)**
+* **[Introduction](https://github.com/rpitv/glimpse/wiki/API)**
+  * **[Glossary](https://github.com/rpitv/glimpse/wiki/API#glossary)**
 * **[NestJS](https://github.com/rpitv/glimpse-api/wiki/NestJS)**
 * **[Database](https://github.com/rpitv/glimpse-api/wiki/Database)**
   * **[Prisma Schema](https://github.com/rpitv/glimpse-api/wiki/Database#prisma-schema)**
