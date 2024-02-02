@@ -4,8 +4,6 @@
 
 ## API
 
-# Table of Contents
-
 * **[Introduction](https://github.com/rpitv/glimpse-api/wiki)**
   * **[Glossary](https://github.com/rpitv/glimpse-api/wiki#glossary)**
 * **[NestJS](https://github.com/rpitv/glimpse-api/wiki/NestJS)**
@@ -21,8 +19,6 @@
 * **[Rate Limiting](https://github.com/rpitv/glimpse-api/wiki/Rate-Limiting)**
 * **[Bootstrapping](https://github.com/rpitv/glimpse-api/wiki/Bootstrapping)**
 * **[Deployment](https://github.com/rpitv/glimpse-api/wiki/Deployment)**
-
-*
 
 ***
 
