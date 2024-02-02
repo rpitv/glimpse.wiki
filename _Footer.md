@@ -1,1 +1,1 @@
-https://rpitv.org/ - An [RCOS](https://rcos.io/) project.
+https://rpi.tv/ - An [RCOS](https://rcos.io/) project.
